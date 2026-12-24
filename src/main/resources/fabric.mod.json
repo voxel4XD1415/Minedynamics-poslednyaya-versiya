@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "minedynamics",
+  "version": "${version}",
+  "name": "Mine Dynamics",
+  "description": "Обвалы, газовые карманы и подземные воды в шахтах.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["mod.minedynamics.MineDynamics"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
